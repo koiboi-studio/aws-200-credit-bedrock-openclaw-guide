@@ -37,6 +37,11 @@
       line-height: 1.55;
       margin: 0 0 26px;
     }
+    .actions {
+      display: grid;
+      gap: 12px;
+      margin: 0 0 22px;
+    }
     a {
       display: block;
       width: 100%;
@@ -50,6 +55,25 @@
       font-weight: 700;
       box-shadow: 0 14px 38px rgba(21, 148, 255, .28);
     }
+    a.secondary {
+      background: transparent;
+      border: 1px solid rgba(245, 248, 251, .24);
+      color: #e8f1f9;
+      box-shadow: none;
+      font-size: 18px;
+    }
+    ol {
+      text-align: right;
+      margin: 0 auto 22px;
+      padding-inline-start: 22px;
+      color: #d8e2ea;
+      line-height: 1.6;
+      font-size: 16px;
+      max-width: 420px;
+    }
+    li {
+      margin: 6px 0;
+    }
     small {
       display: block;
       margin-top: 18px;
@@ -62,7 +86,15 @@
   <main>
     <h1>המדריך מוכן</h1>
     <p>קבל את מדריך ה־PDF לקבלת עד $200 קרדיט AWS ולהפעלת Claude Code דרך Bedrock ו־OpenClaw.</p>
-    <a href="./AWS_200_Credit_Bedrock_OpenClaw_HE.pdf" target="_blank" rel="noopener">פתח את המדריך</a>
+    <div class="actions">
+      <a href="./AWS_200_Credit_Bedrock_OpenClaw_HE.pdf" target="_blank" rel="noopener">פתח את המדריך</a>
+      <a class="secondary" href="./AWS_200_Credit_Bedrock_OpenClaw_HE.pdf" download>שמור PDF לקבצים</a>
+    </div>
+    <ol>
+      <li>באייפון: לחץ על "פתח את המדריך".</li>
+      <li>לחץ על כפתור השיתוף.</li>
+      <li>בחר "Save to Files" כדי לשמור בקבצים.</li>
+    </ol>
     <small>זה טיפ ממני מכל הלב.</small>
   </main>
 </body>
